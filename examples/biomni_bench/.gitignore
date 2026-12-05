@@ -1,0 +1,2 @@
+# Tasks downloaded with fetch_task.sh: only their packed tarballs are committed
+tasks/*/

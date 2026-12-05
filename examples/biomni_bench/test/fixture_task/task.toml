@@ -1,0 +1,14 @@
+# A synthetic task in BiomniBench-DA's layout, for testing the containers
+schema_version = "1.4"
+
+[agent]
+timeout_sec = 300.0
+
+[verifier]
+timeout_sec = 900.0
+
+[verifier.env]
+JUDGE_PROVIDER = "${JUDGE_PROVIDER:-openai}"
+JUDGE_MODEL = "${JUDGE_MODEL:-fake-judge}"
+JUDGE_BASE_URL = "${JUDGE_BASE_URL:-}"
+JUDGE_API_KEY = "${JUDGE_API_KEY:-}"

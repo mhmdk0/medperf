@@ -1,0 +1,12 @@
+# Harbor, for its Terminus-2 agent (and LiteLLM, which it calls LLMs with)
+harbor==0.27.0
+# Preinstalled for the agent's analyses. The task's environment has none (the
+# agent installs what it needs); preinstalling them saves time and requests
+numpy
+pandas
+scipy
+statsmodels
+lifelines
+scikit-learn
+matplotlib
+seaborn

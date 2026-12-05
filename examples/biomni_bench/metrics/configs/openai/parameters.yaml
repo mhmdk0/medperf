@@ -1,0 +1,5 @@
+# Variables for the judge, over the defaults in the task's task.toml
+# ([verifier.env]), as you would export them for Harbor. None are set: the judge
+# is the task's own, OpenAI's gpt-6.1-sol (the API key is OPENAI_API_KEY, see
+# container_config.yaml), so scores are comparable with the published ones
+judge_env: {}

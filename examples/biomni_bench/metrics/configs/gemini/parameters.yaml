@@ -1,0 +1,8 @@
+# Variables for the judge, over the defaults in the task's task.toml
+# ([verifier.env]), as you would export them for Harbor. The tasks' default
+# judge is OpenAI's gpt-6.1-sol; these use Gemini's free tier instead (the API
+# key is GEMINI_API_KEY, see container_config.yaml). Scores from another judge
+# model are not comparable with the published ones
+judge_env:
+  JUDGE_PROVIDER: gemini
+  JUDGE_MODEL: gemini-3.5-flash

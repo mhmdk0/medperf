@@ -1,0 +1,21 @@
+RUBRIC: Count the rows of a table
+
+Total Points: 100/100
+
+CRITERIA (2):
+
+Criterion 1: Data loading
+
+    Description: Loads samples.csv.
+    Levels: A=50 B=25 C=0
+      [A]: Loads the file and reports its shape.
+      [B]: Loads the file.
+      [C]: Does not load the file.
+
+Criterion 2: Answer
+
+    Description: Reports the number of rows.
+    Levels: A=50 B=25 C=0
+      [A]: Answers 3.
+      [B]: Answers with an off-by-one count.
+      [C]: Wrong or no answer.

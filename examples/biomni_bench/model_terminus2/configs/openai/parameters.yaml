@@ -1,0 +1,12 @@
+# The LLM, as a LiteLLM model name (provider/model). Its API key is passed from
+# your environment: see `environment:` in container_config.yaml
+model: openai/gpt-6.1-sol
+# For an OpenAI-compatible server instead (e.g. vLLM): model: openai/<name>
+api_base: null
+temperature: null
+# Terminus-2's limit on LLM calls (null: no limit, Harbor's default)
+max_turns: null
+# null: the task's own limit ([agent] timeout_sec in task.toml, 1 hour)
+timeout_sec: null
+# Wait at least this long between two LLM requests (0: no wait)
+min_seconds_between_requests: 0

@@ -1,0 +1,19 @@
+container_type: DockerImage
+image: mhmdk0/biomni-bench-terminus2:0.0.1
+tasks:
+  infer:
+    run_args:
+      environment:
+        # Taken from the environment you run MedPerf in (Slurm launcher only)
+        OPENAI_API_KEY: ${OPENAI_API_KEY}
+    input_volumes:
+      data_path:
+        mount_path: /mlcommons/volumes/data
+        type: directory
+      parameters_file:
+        mount_path: /mlcommons/volumes/parameters/parameters_file.yaml
+        type: file
+    output_volumes:
+      output_path:
+        mount_path: /mlcommons/volumes/predictions
+        type: directory

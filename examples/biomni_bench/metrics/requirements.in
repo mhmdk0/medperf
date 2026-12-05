@@ -1,0 +1,4 @@
+pyyaml
+# What the tasks' judge (tests/llm_judge.py) calls its LLM with, pinned as in
+# their verifier image (tests/Dockerfile)
+litellm==1.102.1
